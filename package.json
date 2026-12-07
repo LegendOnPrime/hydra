@@ -1,0 +1,31 @@
+{
+  "name": "hydra",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Visual command center for Claude Code + Ruflo multi-agent sessions",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:server": "npm run dev --workspace=@hydra/server",
+    "dev:web": "npm run dev --workspace=@hydra/web",
+    "build": "npm run typecheck --workspaces --if-present && npm run build --workspace=@hydra/web",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  },
+  "allowScripts": {
+    "esbuild@0.21.5": true,
+    "esbuild@0.28.2": true
+  }
+}
