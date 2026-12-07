@@ -154,7 +154,7 @@ Unfinished or untested:
   `null`, which browsers send from sandboxed iframes and `file://` pages. That
   is probably an open cross-site path and has not been fixed.
 - No authentication. Anyone with a shell on the machine can read it.
-- No license file has been chosen yet.
+- Licensed under MIT (see `LICENSE`).
 
 ## Status
 
@@ -172,3 +172,7 @@ author; not maintained as a product, no releases, no support.
 More detail: `docs/HYDRA_ARCHITECTURE.md`, `docs/DEVELOPMENT.md`,
 `docs/ENVIRONMENT.md` (environment survey from the author's machine, with
 identifiers redacted), `docs/RUFLO_INTEGRATION.md`.
+
+## License
+
+MIT. See [`LICENSE`](LICENSE). You need your own API keys and accounts for any service this code talks to. None are included.
